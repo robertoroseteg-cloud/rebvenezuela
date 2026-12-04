@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>La visita del verdugo</title>
+      <description>Rebelión · Venezuela — https://rebelion.org/la-visita-del-verdugo/</description>
+      <link>https://rebelion.org/la-visita-del-verdugo/</link>
+      <guid isPermaLink="false">eae445821ea72b92</guid>
+      <pubDate>Fri, 04 Dec 2026 20:40:53 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebvenezuela/episodios/eae445821ea72b92.mp3" length="3159072" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Apuntes al inicuo plan «Venezuela Renace» y al endeudamiento grosero con austeridad y ajuste</title>
       <description>Rebelión · Venezuela — https://rebelion.org/apuntes-al-inicuo-plan-venezuela-renace-y-al-endeudamiento-grosero-con-austeridad-y-ajuste/</description>
       <link>https://rebelion.org/apuntes-al-inicuo-plan-venezuela-renace-y-al-endeudamiento-grosero-con-austeridad-y-ajuste/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">994498a1878f933f</guid>
       <pubDate>Wed, 22 Jul 2026 17:01:59 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebvenezuela/episodios/994498a1878f933f.mp3" length="4729536" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>EE.UU. impone su plan de «tutela» política, económica y financiera a Venezuela</title>
-      <description>Venezuela – Rebelion — https://rebelion.org/ee-uu-impone-su-plan-de-tutela-politica-economica-y-financiera-a-venezuela/</description>
-      <link>https://rebelion.org/ee-uu-impone-su-plan-de-tutela-politica-economica-y-financiera-a-venezuela/</link>
-      <guid isPermaLink="false">1b1521a1e930ef10</guid>
-      <pubDate>Mon, 20 Jul 2026 17:10:16 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebvenezuela/episodios/1b1521a1e930ef10.mp3" length="3731616" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>

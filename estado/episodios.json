@@ -1,5 +1,14 @@
 [
   {
+    "id": "eae445821ea72b92",
+    "titulo": "La visita del verdugo",
+    "fuente": "Rebelión · Venezuela",
+    "enlace": "https://rebelion.org/la-visita-del-verdugo/",
+    "archivo": "eae445821ea72b92.mp3",
+    "bytes": 3159072,
+    "timestamp": 1796416853
+  },
+  {
     "id": "1dc3860c22fb9e54",
     "titulo": "Apuntes al inicuo plan «Venezuela Renace» y al endeudamiento grosero con austeridad y ajuste",
     "fuente": "Rebelión · Venezuela",
@@ -169,14 +178,5 @@
     "archivo": "994498a1878f933f.mp3",
     "bytes": 4729536,
     "timestamp": 1784739719
-  },
-  {
-    "id": "1b1521a1e930ef10",
-    "titulo": "EE.UU. impone su plan de «tutela» política, económica y financiera a Venezuela",
-    "fuente": "Venezuela – Rebelion",
-    "enlace": "https://rebelion.org/ee-uu-impone-su-plan-de-tutela-politica-economica-y-financiera-a-venezuela/",
-    "archivo": "1b1521a1e930ef10.mp3",
-    "bytes": 3731616,
-    "timestamp": 1784567416
   }
 ]
