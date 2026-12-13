@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Venezuela: El gran repliegue</title>
+      <description>Rebelión · Venezuela — https://rebelion.org/venezuela-el-gran-repliegue/</description>
+      <link>https://rebelion.org/venezuela-el-gran-repliegue/</link>
+      <guid isPermaLink="false">0c4e6eb088d388ff</guid>
+      <pubDate>Sun, 13 Dec 2026 04:15:15 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebvenezuela/episodios/0c4e6eb088d388ff.mp3" length="4668912" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Liberados los ocho sindicalistas de Ferrominera tras 48 horas de secuestro</title>
       <description>Rebelión · Venezuela — https://rebelion.org/liberados-los-ocho-sindicalistas-de-ferrominera-tras-48-horas-de-secuestro/</description>
       <link>https://rebelion.org/liberados-los-ocho-sindicalistas-de-ferrominera-tras-48-horas-de-secuestro/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">9ec643a9fff2abc5</guid>
       <pubDate>Thu, 30 Jul 2026 14:24:23 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebvenezuela/episodios/9ec643a9fff2abc5.mp3" length="3867984" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Buitres sobrevuelan los escombros: tropas y empresas estadounidenses se abalanzan sobre Venezuela</title>
-      <description>Venezuela – Rebelion — https://rebelion.org/buitres-sobrevuelan-los-escombros-tropas-y-empresas-estadounidenses-se-abalanzan-sobre-venezuela/</description>
-      <link>https://rebelion.org/buitres-sobrevuelan-los-escombros-tropas-y-empresas-estadounidenses-se-abalanzan-sobre-venezuela/</link>
-      <guid isPermaLink="false">75f8c02c367535fa</guid>
-      <pubDate>Wed, 29 Jul 2026 16:54:55 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebvenezuela/episodios/75f8c02c367535fa.mp3" length="5728032" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
