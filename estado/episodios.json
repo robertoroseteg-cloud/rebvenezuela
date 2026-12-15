@@ -1,5 +1,23 @@
 [
   {
+    "id": "7cfb4211cd38db34",
+    "titulo": "Proclama por la patria del pueblo soberano",
+    "fuente": "Rebelión · Venezuela",
+    "enlace": "https://rebelion.org/proclama-por-la-patria-del-pueblo-soberano/",
+    "archivo": "7cfb4211cd38db34.mp3",
+    "bytes": 2867904,
+    "timestamp": 1797328694
+  },
+  {
+    "id": "0d18b954f02f66bc",
+    "titulo": "Bolívar y la deuda pública",
+    "fuente": "Rebelión · Venezuela",
+    "enlace": "https://rebelion.org/bolivar-y-la-deuda-publica/",
+    "archivo": "0d18b954f02f66bc.mp3",
+    "bytes": 2539152,
+    "timestamp": 1797328664
+  },
+  {
     "id": "0c4e6eb088d388ff",
     "titulo": "Venezuela: El gran repliegue",
     "fuente": "Rebelión · Venezuela",
@@ -160,23 +178,5 @@
     "archivo": "d9ca522fa297dd00.mp3",
     "bytes": 1590192,
     "timestamp": 1786454552
-  },
-  {
-    "id": "1aad57344a37b04e",
-    "titulo": "Trump ha convertido Venezuela en un protectorado <i>de facto</i> y la comunidad internacional prefiere mirar hacia otro lado",
-    "fuente": "Venezuela – Rebelion",
-    "enlace": "https://rebelion.org/trump-ha-convertido-venezuela-en-un-protectorado-de-facto-y-la-comunidad-internacional-prefiere-mirar-hacia-otro-lado/",
-    "archivo": "1aad57344a37b04e.mp3",
-    "bytes": 4191264,
-    "timestamp": 1785421505
-  },
-  {
-    "id": "9ec643a9fff2abc5",
-    "titulo": "Respuestas comunales tras el terremoto: Catia La Mar (Parte I)",
-    "fuente": "Venezuela – Rebelion",
-    "enlace": "https://rebelion.org/respuestas-comunales-tras-el-terremoto-catia-la-mar-parte-i/",
-    "archivo": "9ec643a9fff2abc5.mp3",
-    "bytes": 3867984,
-    "timestamp": 1785421463
   }
 ]
