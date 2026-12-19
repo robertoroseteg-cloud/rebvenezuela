@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>La «colombianización» de Venezuela</title>
+      <description>Rebelión · Venezuela — https://rebelion.org/la-colombianizacion-de-venezuela/</description>
+      <link>https://rebelion.org/la-colombianizacion-de-venezuela/</link>
+      <guid isPermaLink="false">b1d1810742d06189</guid>
+      <pubDate>Sat, 19 Dec 2026 16:53:48 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebvenezuela/episodios/b1d1810742d06189.mp3" length="2656512" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>Proclama por la patria del pueblo soberano</title>
       <description>Rebelión · Venezuela — https://rebelion.org/proclama-por-la-patria-del-pueblo-soberano/</description>
       <link>https://rebelion.org/proclama-por-la-patria-del-pueblo-soberano/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">9e3de50cf9e467f2</guid>
       <pubDate>Tue, 11 Aug 2026 13:26:17 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebvenezuela/episodios/9e3de50cf9e467f2.mp3" length="14839920" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>Elías Jaua encabeza en Venezuela la resistencia del chavismo antiimperialista</title>
-      <description>Venezuela – Rebelion — https://rebelion.org/elias-jaua-encabeza-en-venezuela-la-resistencia-del-chavismo-antiimperialista/</description>
-      <link>https://rebelion.org/elias-jaua-encabeza-en-venezuela-la-resistencia-del-chavismo-antiimperialista/</link>
-      <guid isPermaLink="false">d9ca522fa297dd00</guid>
-      <pubDate>Tue, 11 Aug 2026 13:22:32 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebvenezuela/episodios/d9ca522fa297dd00.mp3" length="1590192" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
