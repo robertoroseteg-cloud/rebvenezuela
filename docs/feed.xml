@@ -8,6 +8,14 @@
     <itunes:author>Pipeline automatico</itunes:author>
     
     <item>
+      <title>Venezuela ante la picana económica</title>
+      <description>Rebelión · Venezuela — https://rebelion.org/903944-2/</description>
+      <link>https://rebelion.org/903944-2/</link>
+      <guid isPermaLink="false">ce2b5c51004936ff</guid>
+      <pubDate>Mon, 21 Dec 2026 21:03:50 GMT</pubDate>
+      <enclosure url="https://robertoroseteg-cloud.github.io/rebvenezuela/episodios/ce2b5c51004936ff.mp3" length="10532448" type="audio/mpeg"/>
+    </item>
+    <item>
       <title>La «colombianización» de Venezuela</title>
       <description>Rebelión · Venezuela — https://rebelion.org/la-colombianizacion-de-venezuela/</description>
       <link>https://rebelion.org/la-colombianizacion-de-venezuela/</link>
@@ -158,14 +166,6 @@
       <guid isPermaLink="false">01cd65030705f778</guid>
       <pubDate>Wed, 12 Aug 2026 13:27:07 GMT</pubDate>
       <enclosure url="https://robertoroseteg-cloud.github.io/rebvenezuela/episodios/01cd65030705f778.mp3" length="5103360" type="audio/mpeg"/>
-    </item>
-    <item>
-      <title>El retiro oficial de Venezuela de la CPI: ¿así de fácil creen engañar al mundo?</title>
-      <description>Venezuela – Rebelion — https://rebelion.org/el-retiro-oficial-de-venezuela-de-la-cpi-asi-de-facil-creen-enganar-al-mundo/</description>
-      <link>https://rebelion.org/el-retiro-oficial-de-venezuela-de-la-cpi-asi-de-facil-creen-enganar-al-mundo/</link>
-      <guid isPermaLink="false">9e3de50cf9e467f2</guid>
-      <pubDate>Tue, 11 Aug 2026 13:26:17 GMT</pubDate>
-      <enclosure url="https://robertoroseteg-cloud.github.io/rebvenezuela/episodios/9e3de50cf9e467f2.mp3" length="14839920" type="audio/mpeg"/>
     </item>
   </channel>
 </rss>
